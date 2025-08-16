@@ -1,0 +1,12 @@
+﻿name: MeltDown
+main: dev.yourname.meltdown.MeltDownPlugin
+version: 1.0.0
+api-version: "1.20"
+commands:
+  melt:
+    description: Melt the item in hand (or all eligible items) into base ingredients.
+    usage: "/melt [all]"
+    permission: meltdown.use
+permissions:
+  meltdown.use:
+    default: true
